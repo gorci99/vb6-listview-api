@@ -1,0 +1,20 @@
+# Arquivos desnecessários do VB6
+*.vbw
+MSSCCPRJ.SCC
+
+# Binários
+*.exe
+*.dll
+*.ocx
+*.obj
+*.pdb
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Pastas
+/bin/
+/obj/
+/Debug/
+/Release/
